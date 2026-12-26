@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Muscle Crave is an all-in-one fitness ecosystem connecting gyms, members, fitness brands and product sellers.">
+<title>Muscle Crave | Your Fitness. Your Business. One Ecosystem.</title>
+<style>
+:root{--red:#f20d42;--red2:#ff315c;--bg:#08090b;--panel:#111317;--panel2:#171a20;--text:#f5f5f6;--muted:#a8abb3;--line:#292c33;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,9,11,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand img{display:block;width:62px;height:54px;object-fit:contain;border-radius:7px}.brand-name{font-size:15px;font-weight:850;letter-spacing:1.7px;white-space:nowrap;color:#f5f5f6}.brand-name b{color:var(--red)}
+nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav a{font-size:13px;color:#d1d2d6;transition:.2s}nav a:hover{color:var(--red)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--red);color:white;padding:12px 18px;border-radius:8px;font-weight:750;font-size:13px;border:1px solid var(--red);transition:.2s}
+.nav-cta:hover,.btn:hover{background:#d90035;transform:translateY(-2px)}
+.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 11px;border-radius:7px}
+.hero{position:relative;overflow:hidden;padding:92px 0 82px;background:radial-gradient(ellipse at 82% 25%,rgba(242,13,66,.2),transparent 34%),linear-gradient(120deg,#08090b 35%,#151116)}
+.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(242,13,66,.18);border-radius:50%;right:-120px;top:-130px;box-shadow:0 0 0 55px rgba(242,13,66,.025),0 0 0 110px rgba(242,13,66,.02)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:var(--red2);font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
+h1{font-size:clamp(42px,6.4vw,76px);line-height:1.02;letter-spacing:-2.8px;margin:18px 0}
+h1 span,.accent{color:var(--red)}
+.lead{font-size:18px;color:#c1c3ca;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn.secondary{background:transparent;border-color:#4a4d55;color:white}.btn.secondary:hover{border-color:var(--red);color:white}
+.hero-card{background:linear-gradient(145deg,#1a1c22,#0d0e11);border:1px solid #343039;border-radius:18px;padding:26px;box-shadow:0 25px 80px #0008}
+.hero-logo{width:100%;max-width:250px;height:205px;object-fit:contain;margin:0 auto 22px;display:block;border-radius:12px}
+.hero-card h3{font-size:20px;margin:0 0 8px}.hero-card p{color:var(--muted);font-size:14px;margin:0}
+.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.stat{background:#101115;border:1px solid var(--line);padding:13px;border-radius:10px;text-align:center}
+.stat b{display:block;color:var(--red);font-size:20px}.stat small{color:var(--muted);font-size:10px}
+section{padding:78px 0;border-top:1px solid #191b20}
+.section-head{max-width:720px;margin-bottom:34px}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-1.2px;margin:10px 0}
+.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:23px;transition:.22s}
+.card:hover{transform:translateY(-4px);border-color:#733044}
+.icon{width:46px;height:46px;border-radius:12px;background:rgba(242,13,66,.12);display:grid;place-items:center;color:var(--red);margin-bottom:17px}
+.icon svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:18px;margin:0 0 7px}.card p{font-size:14px;color:var(--muted);margin:0}
+.band{background:linear-gradient(100deg,rgba(242,13,66,.13),rgba(242,13,66,.025));border:1px solid rgba(242,13,66,.25);border-radius:18px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+.band h3{font-size:25px;margin:0 0 5px}.band p{color:var(--muted);margin:0}
+.steps{counter-reset:step}.step{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}.step:last-child{border:0}
+.num{flex:none;width:38px;height:38px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-weight:800}
+.step h3{margin:0 0 3px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:14px}
+.founders{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.person{background:#111317;border:1px solid var(--line);padding:24px;border-radius:14px}
+.person .initial{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#2a1119;color:#ff5478;font-weight:850;font-size:18px;margin-bottom:16px}
+.person h3{margin:0;font-size:17px}.person p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.policy{background:#101216;border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}
+.policy summary{cursor:pointer;padding:18px 20px;font-weight:750;list-style:none;display:flex;justify-content:space-between;gap:15px}
+.policy summary::-webkit-details-marker{display:none}.policy summary:after{content:"+";color:var(--red);font-size:22px;line-height:1}
+.policy[open] summary:after{content:"−"}
+.policy-content{padding:0 20px 20px;color:#c1c3ca;font-size:14px}
+.policy-content h4{color:white;margin:16px 0 5px}.policy-content p{margin:6px 0}.policy-content ul{padding-left:20px}
+.notice{border-left:3px solid var(--red);background:#1a1116;padding:14px 16px;color:#d8cbd0;border-radius:0 8px 8px 0;font-size:13px;margin:18px 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.contact-box{background:#111317;border:1px solid var(--line);padding:25px;border-radius:14px}
+.contact-box p{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:12px}
+.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.footer-brand{display:flex;align-items:center;gap:10px}.footer-brand img{width:58px;height:50px;object-fit:contain;border-radius:6px}.footer-brand .brand-name{font-size:13px}
+.small-links{display:flex;gap:16px;flex-wrap:wrap}.small-links a:hover{color:var(--red)}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-card{max-width:540px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.brand img{width:52px;height:46px}.brand-name{font-size:13px;letter-spacing:1px}.menu{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0b0c0f;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.nav-cta{display:none}.grid,.founders,.contact{grid-template-columns:1fr}.hero{padding:65px 0}.band{align-items:flex-start;flex-direction:column}.mini-stats{grid-template-columns:1fr 1fr 1fr}section{padding:60px 0}h1{letter-spacing:-1.7px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Muscle Crave home"><img src="data:image/webp;base64,UklGRuQOAABXRUJQVlA4WAoAAAAgAAAAOgIAWwIASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg9gwAAFCRAJ0BKjsCXAI+bTaXSSQjIiEjVhgwgA2JaW78GZa24H4R2T/iz9peHtxdj439X+9P5Kduuh/q2/Pfz/q8eYJ+kP+1/rvYk8wnnn3if/5fSSWQBVqHtTB09CNHGOmrTXgeWmvA8tNeB5aa8Dy014HlprwPLTXgeWmvA8tNeB5aa8Dy014HlprwPLTXgeWmvA8tNeB5aa8Dy014HlprwPLTXgeWmvA8tNeB5bycY6atRAf3vrwPLTXgfJaVvxbwXOWt4HnW/nZ68DzrfzRxjpq014HlprwPLTXgeWmvA81fFuXvuBjq45pi8D0I0cY6642+Erl6fOz14574NMDy014HlprwPLTXgeWmvA8tNeB5abA55aa8Fzjb4St768c9768Dy014HlprwPLTXgucbXgeWmGM5kfaDxRjs8idGVKtYJQP8Be0Z2BG1/cI2fakALN8XMIfntFkUQ0NY/3lA+9nnY4tPprq7zNuUxKVzW/egFfFpp8SON2MFRqte3WgUJkMtCvR9QVUEgC2O5ktBXLGqoBF7dE9H63WP73vrv5Y/NY8zlQ6l1IpleqY4whyZK+i5byNfOBnQc0Q+yWL4JzPksM8vqOQMPfzrS8ygk9JrvvmjjE/fAzQ1G1EjfAcVOjx7dJvh4MbUdPzIesfBNxOA5/+nVid4Wk26cCQH/B5DFP9kr5x/sLLeLaIZvA8s9uk+GGppDAYUyTO/o8sGTfxNjf0ZpzapDBJyxbfEw4+xmQ2gJKjHdF8GPflGbUUOcY6ap26tc8j4VXYGO/L+DXDY0fCkl4otAtDdEQcn5OKsQMpGNTBMiBCGI+Zc8tNeBrVc13OHGtXv/VPiMfxjPoxwZl/fh7BX+w7GFT8F7cPSffmFKuRTLWb8HQdtMKZKijbA55aa64PXx1K3U6gObJxeUqOLuCYau3lAhcucL769X3DTgx9ZIQrZvIggX7LK1LyAsIdzaMNjZLAXN2pehoatQF1OWlHcboRmQBRc8tNXQEgu1xsS9y611E/PT1P5RKp5Pzw7H/rrkVHSjdtLHy6BC2rENd8yACxAUAEtzMYX/TVpq2WJodokiBwiIv/7g4McGd1Vk9tBhZ95K2eh8XSg1htzZIZvBxB6GQTB8Q7xclpW98Min5EOGSFTPNne2I2/J01TpWUf32IfYDKgOq18i79noR63ByPI8i1jia2Od5bRjK19ZzpELr314HlO/bkCXFcg1qSArPrrkaaOM0UdIPwJG45RuKSjcU7GYJKMv2uISnTVpq2bKRIfx9dctcDr1nZ53EZ5PCehGjk7pq014HlprwPLTXgeWmvA8tNeB5aa8Dy014HlqH9P4mJo4x01aa8Dy014Hl194LnG14HlprwPLTXgeWmvA8tNeB5ammB5aa8Dy02Bzy5W8Dy014HlprwPLTXgeWmvA8tNeB5aa8Dy014HlqH9Ppq014HlpsDnlprwPLTfCVy8fNHGOmrTXgeWmvA8tNeB5aa8Dy014HlprwPLTXgeWmvA8t5OMdNWmvA8tNeB5aa8Dy014HlprwPLTXgeWmvA8tNeB5aasAA/v0wQAAAAAAAAAAwogwogAAOAL1fRWwFEXCohhjbiGAAN0gAABJx+3TJ/Pfh9VuExMAAAPgMINaKvtoXubhMrgDr/2JgA0VpPNkj4CU/OjzmQsvfzkYV1DIwfH03U0cSjrwPPIW2nZx/IhMQ91w0BVTC0Gseibm3kvOUXRXhGKXusANhNCBOtA0asiHKya3V8mhdZMTJbWClyH3Afx9hERjKXBTcvI+xAPPHESEKiyJL24Uy5T0XW5HcAFvvrfG+KTv+mXBghBpXSqAYKAN6qlx4AXPAJnQMLVOa1vcthWYyib7Q0sQSRFd0P66KJ2n/vkWQK0nzPb04zNNlMG5cb7/lmtRg1ChPPLongx/YwuEzDL1Ktmhg8Rig+NHPGilZtwx+aDKFR1Ha5oJsp8PIBZnXpjG1ie9OEnrKF0xQx5LXWBBv7dIljF7P6JA9n3miShlgCLQJgmnl1EoZF0AvAsX/lDFxPkKgIeYH8RZsN/m3LJ7uGzVZOlLwP0ftfzJzpwbKh6dH69rMuR+xSXPMiJNsC+pBCpvoQ4d9pmf3Lai1FJhC8xlMzdlIO8ZmAJTIMugjjgEjsqr6s2qv2n8dgrrcDupHBGDSxx+mNpbW+6yH/e0v+uUdeue39aByR/nuL7brNHuJULbhIGXgAw5xJY9KNoGN1V0a2+N6qV0OXI6WvB7uMQelzYlSJRjGOff0ieCP3493+TT/nIFgCnKWu8FBbz4nIG2cbJBf6iolI7QrAYIb82pNsY4qv9U2r/SxQR/iULtRMc27kCmf0+aSsQHpnUoyrmBongw260eZD1GVQC/+zWYsgGW8dTEhg6uIQcc4mFv+RKVYv/gbnZSOLp9yphP4xCWVzWqRt341NPppMAGH71297p5JN1WTMWLG3g/UxlxzhfAIGpz109wOv1aKTson+JCmL2tiYVVLRkv8CQME+D5DpIPLxATiLaKTWRHpkyiVKceuCoszILN7MfH/Q6frvhpFIiQ48frHkp9hcj+zF1N3pNUzTYkD+hkgAS5HimTJRzMfeeuLkMD/3VWkHGqGZk/ycaJWmBoiG172vditeCcggsJhDyDnAxOBdJBEHhQ9G5z4Y0LHdTZbdSjkEmJEuhCF91yAfGIYaMclw5mj6TOlKlp+KbCws/36C9bzJl6FTBWQhuGpP7EiWO0X76xRs6bH3gAcVDQdetr+Q1jPhQB7kVUFvGe5kl/th7tRJyFfyOoFhGuhMfw7rSx1nB65nDhFJyISo0urVzGkZuL8bORYAjdBcw2MEvWcj32wyJKhtjrgSP9yXx6CzmXPAh3yOlcbDp4+VC8LD4ReK+08eXYprvWGLSsS085xhyeKxWomX8vHv95XzN9NqUp17DCSHR8RYBvXcEyxG5tqbJDjl7fXIduJYRHUmuJ02jdXRaBUe4OOn+MHKZuV/PHmrV6FHI2xyrFZUb95D41+keDxF3pTM9SOzh6gl1FQKeftAH2Gav6qyj9x0+XyQn3ENBY12ZjgyuNb3x81C1gYBOn79z2wWkHiiifwB5RsC+wvU/RA/Ddu3PcZs7EcqjAbdAxiRgG0AVWeiD4MobHugyRiJvEin4oAtGd5snbGN+Bj+XVwRVC34JZH0GGKtRj1BbmjdtTpqa7QJnTgdjhczTnl+L5KEohJ1VhyRT7wYaaX7BKp5e/Vp586tlzTQsYmIsG/fEoQ9IA7bNSntAjzoh80kDAi+bAyQAbfN9DcutPvbi5cm+5FTpZM3bjgNACfFBl5TKuL6NEGkaa0FbXPFJs/v1FpdNjG/S5vYJi4LHP4SzEDWiQ0l7zqjGqRfQeB+8N5t0mHpWymuYwSA5ceXiYdU6al+BY62ysR5GMPo1LVb7NWhF2dKncIHRFmGVayzKOEPE/+dKQDWO+wv9uflWriCSLhOqKigA3frS/shDKBHokuPcsaQwp25RCo5QzNG+7HPLjXXeG8S4v4a/urzJPgZ5sIehovIIMfTtND/FrHnF1yHHh7R+5JQC9a4nbIj7ZOVjkHHz3Qox9UcJwhpigI1XjD6YERj4FmKq2DbWmkglZ7DV9Ez/s4T2SUjCWTR9R65a9zy3aqV6Z4cR/P97L+6Z1Y8g4IwLoN1suEDbyn5McUDKyZvauMlH33ZOBX3ctQMhNtWm6wHERyAA3f7+uvLweGA9wHE269oForXxY7KBFRezBlIpc6oHmjaDOgm9kYelbi6RCn1xXnBuPyw/Pv7WTchsgNXU2urh3K4x79IUJxJh1I+rIlzF7lBdT6cTJ2QStK0jCOGGGipPOa2pHyHAUjRE2/R9WDQ9jH3bXfomyBgzLeBzUETXUlhioYrH/VNXx//M5x6aQu7/lO9FUall4QhT4eCmL9JR7Ey6X6lAQPQ24zlQA0tl7bHhrXsxRRkk195geinLer/li8PN29TlkX/Y/Yx0tA1EosUnE8xIPjFEJIrg/+vFtbtKNjAcYdL7TMiTMuWrowHNE9hH0L3UBJkWvoGyoWoxoAtKPuWww0GZqd0F+Y33+iGr+TGPcuynzl5t3NL8cYf3bmty5aQlwcABkQAo/mO2qMATCAK7HP7OPye9nkdcp8+JI77NJFX3jsjfPmFFfym5m8jJjWX53l+Qs4BcbyCcjI2ad0RNrBRpsFHFx/8KmFy02b+lY3j3kkzFE0tQ4PtNqfXeO931Hs31qoHUIObA4dbHFraMRXFl6OYvbAIl1L7BwccIHEyfL+lWUJCdyfLlG3pn5E9OpoZ6Y9g+WDVKanMKkYvVme31QAAAThQAYOqKRbFTugp8gLoI3sAAAQVdAhDCOzhE6AGgK2TuNU6Nzt0gAAAkegDyilGxzXGeYAAAAAAbJwjF5wUqmIAAAAAAAAAA==" alt="Muscle Crave logo"></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+   <a href="#about">Our Idea</a><a href="#ecosystem">Ecosystem</a><a href="#how">How It Works</a><a href="#founders">Founders</a><a href="#privacy">Privacy & Policies</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#ecosystem">Explore the ecosystem ↗</a>
+ </div>
+</header>
+<main>
+<section class="hero" id="home" style="border:0">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">The all-in-one fitness business ecosystem</div>
+   <h1>Your fitness.<br><span>Your business.</span><br>One ecosystem.</h1>
+   <p class="lead">Discover gyms, connect with fitness communities, manage memberships and shop fitness products — while helping gyms and fitness brands grow their businesses.</p>
+   <div class="actions"><a class="btn" href="#ecosystem">Discover Muscle Crave <span>→</span></a><a class="btn secondary" href="#about">Explore our idea</a></div>
+  </div>
+  <div class="hero-card">
+   <img class="hero-logo" src="data:image/webp;base64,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" alt="Muscle Crave official logo">
+   <h3>More than a fitness app.</h3><p>A connected platform bringing the fitness community and fitness businesses together.</p>
+   <div class="mini-stats"><div class="stat"><b>GYMS</b><small>Discover & manage</small></div><div class="stat"><b>SHOP</b><small>Products & stores</small></div><div class="stat"><b>GROW</b><small>Promote & connect</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Our idea</div><h2>One platform. <span class="accent">Every part of fitness.</span></h2>
+   <p>Muscle Crave is being built as an all-in-one fitness ecosystem. Instead of using separate services to find a gym, manage memberships, discover products and promote a fitness business, people can connect through one digital platform.</p>
+  </div>
+  <div class="band"><div><h3>Connecting the fitness world</h3><p>Built for gym owners, members, fitness enthusiasts, sellers and brands.</p></div><a class="btn" href="#contact">Connect with us →</a></div>
+ </div>
+</section>
+
+<section id="ecosystem">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">The ecosystem</div><h2>Everything fitness, <span class="accent">connected.</span></h2><p>One destination for fitness discovery, business tools, shopping and partnerships.</p></div>
+  <div class="grid">
+   <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M2 10v4m4-7v10m12-10v10m4-7v4M6 12h12M9 7v10m6-10v10"/></svg></div><h3>Gym discovery & management</h3><p>Help people discover gyms, explore facilities and membership options. Give gym owners digital tools to manage their business and member relationships.</p></article>
+   <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 10v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Members & fitness community</h3><p>Give members and fitness enthusiasts a place to find gyms, explore services and connect with the wider fitness community.</p></article>
+   <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg></div><h3>Fitness marketplace</h3><p>Bring fitness equipment, apparel, accessories and other fitness products into one online shopping experience.</p></article>
+   <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01"/></svg></div><h3>Individual gym stores</h3><p>Give each participating gym its own storefront to showcase and sell its merchandise, products and services.</p></article>
+   <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="m3 11 18-5-5 18-4-8-9-5Z"/><path d="m12 16 5-5"/></svg></div><h3>Marketing & promotions</h3><p>Help gyms reach potential members through offers, promotions, advertising opportunities and sponsored visibility.</p></article>
+   <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3 1.3 3 3 3ZM8 13c2.2 0 4-1.8 4-4S10.2 5 8 5 4 6.8 4 9s1.8 4 4 4Zm8 2c-2.2 0-4 1.8-4 4v1h10v-1c0-2.2-1.8-4-4-4ZM2 20v-1c0-2.8 2.2-5 5-5h2"/></svg></div><h3>Fitness brand connections</h3><p>Connect gyms, customers, product sellers and fitness brands to support collaborations and business growth.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="how">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">How it works</div><h2>A simple connection for <span class="accent">every user.</span></h2><p>Muscle Crave is designed to serve different parts of the fitness industry through one connected platform.</p></div>
+  <div class="grid">
+   <div class="card steps"><div class="step"><div class="num">1</div><div><h3>Join the platform</h3><p>Members, gym owners, sellers and brands create the appropriate account.</p></div></div><div class="step"><div class="num">2</div><div><h3>Discover & connect</h3><p>Find gyms, services, products and relevant fitness businesses.</p></div></div><div class="step"><div class="num">3</div><div><h3>Book, buy or manage</h3><p>Use available platform features or transact directly with the relevant business.</p></div></div><div class="step"><div class="num">4</div><div><h3>Grow together</h3><p>Build relationships across the fitness community and business ecosystem.</p></div></div></div>
+   <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg></div><h3>For members</h3><p>Discover gyms, explore memberships, shop fitness products and connect with fitness services.</p><br><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div><h3>For gym owners & sellers</h3><p>Build a digital presence, manage business activity, list products and reach new customers.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="founders">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">The people behind the idea</div><h2>Meet the <span class="accent">founding team.</span></h2><p>Building a connected digital ecosystem for the fitness industry.</p></div>
+  <div class="founders">
+   <div class="person"><div class="initial">LT</div><h3>Lingolla Bala Trishanth</h3><p>Founder</p></div>
+   <div class="person"><div class="initial">OS</div><h3>Ollepu Sampath Kumar</h3><p>Co-founder</p></div>
+   <div class="person"><div class="initial">BK</div><h3>B. Karthik</h3><p>Co-founder</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="privacy">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Trust & transparency</div><h2>Privacy, safety <span class="accent">& responsibility.</span></h2><p>These policy summaries explain how Muscle Crave intends to handle information and platform responsibilities. The final legal documents must be completed with the registered entity details and reviewed before launch.</p></div>
+  <details class="policy"><summary>Privacy Policy</summary><div class="policy-content">
+   <h4>Information we may collect</h4><p>Account details such as name, email, mobile number and profile information; gym discovery, booking and membership details; order and transaction references; device and usage information; and optional fitness or health information that users choose to provide.</p>
+   <h4>How information is used</h4><p>To create accounts, connect users with selected gyms and sellers, facilitate bookings and purchases, provide support, maintain security, improve the platform and send service communications. Promotional communications will be handled with the consent or other lawful basis required by applicable law.</p>
+   <h4>Optional health information</h4><p>Health and injury information is optional unless a specific service lawfully requires particular information. Muscle Crave will explain the purpose, seek appropriate consent, limit collection to what is necessary and restrict access. Users should not upload medical records unless requested for a legitimate purpose.</p>
+   <h4>Sharing</h4><p>Necessary information may be shared with the gym or seller selected by the user, payment providers, delivery partners, hosting and support providers, or authorities where legally required. Muscle Crave does not sell personal information as a business practice.</p>
+   <h4>Security, retention and rights</h4><p>Reasonable technical and organisational safeguards will be used. Information will be retained only as needed for stated purposes and legal requirements. Subject to applicable law, users may request access, correction, erasure, withdrawal of consent and grievance redressal by contacting the designated privacy contact.</p>
+   <h4>Cookies and third parties</h4><p>Cookies or similar technologies may support login, security, preferences and analytics. Third-party services may have their own privacy terms.</p>
+   <div class="notice">Before launch, add the registered legal entity name, privacy email, registered address, retention schedule and actual processors. Implement consent, withdrawal, deletion and breach-response processes—not just policy wording.</div>
+  </div></details>
+  <details class="policy"><summary>Gym Injury, Health & Liability Disclaimer</summary><div class="policy-content">
+   <p>Exercise and gym activities involve inherent risks, including strains, falls, equipment-related injuries, medical emergencies and, rarely, death. Users should consider their health and seek appropriate medical advice where needed.</p>
+   <p>Independent gym operators are responsible for their premises, equipment maintenance, safety procedures, staff and compliance with applicable law. Users should report hazards and seek immediate medical assistance in an emergency.</p>
+   <p>Muscle Crave provides a digital marketplace and does not ordinarily operate, supervise or control independently listed gym premises or workouts. Responsibility for an incident depends on the facts and applicable law.</p>
+   <p><strong>Nothing in this disclaimer removes a user's legal rights or excludes liability that cannot lawfully be excluded, including liability for negligence, fraud or statutory violations.</strong></p>
+  </div></details>
+  <details class="policy"><summary>Terms & Conditions</summary><div class="policy-content">
+   <p>Muscle Crave connects users with independent gyms, sellers, fitness brands and services. Unless specifically stated otherwise, listed gyms and sellers independently provide their services and products. Users must provide accurate information, protect account credentials and use the platform lawfully.</p>
+   <p>Membership terms, service availability, product descriptions, prices, cancellation conditions and seller details should be reviewed before purchase. Muscle Crave remains responsible for its own platform obligations under applicable law.</p>
+   <p>Terms are governed by Indian law. Any jurisdiction clause will be subject to applicable consumer rights and competent court jurisdiction.</p>
+  </div></details>
+  <details class="policy"><summary>Payments, Refunds & Cancellations</summary><div class="policy-content">
+   <p>Customers may pay gyms or sellers directly, or use an integrated payment provider where available. The responsible merchant, payment route, total price, taxes, fees and applicable cancellation/refund conditions should be shown before checkout.</p>
+   <p>Direct-payment refunds are handled by the receiving gym or seller, subject to law. Platform-facilitated payments are processed through the applicable payment provider and merchant arrangement. Muscle Crave will not hold or settle third-party funds without required authorisation or an appropriately authorised partner arrangement.</p>
+  </div></details>
+  <details class="policy"><summary>Gym Owner & Seller Responsibilities</summary><div class="policy-content">
+   <p>Gym owners must provide accurate business details, maintain applicable permissions, safe premises and equipment, suitably qualified staff, clear membership terms and complaint handling. Sellers must provide accurate listings, genuine and legally marketable products, transparent pricing, delivery information and applicable warranties, returns and refunds.</p>
+   <p>Each independent business remains responsible for its own operations, products, services and legal obligations. Muscle Crave may restrict unlawful or misleading listings, subject to applicable law.</p>
+  </div></details>
+  <details class="policy"><summary>Grievance Redressal</summary><div class="policy-content">
+   <p>Users can raise concerns about privacy, payments, gym listings, memberships, products, advertising, account security or platform content through the official support channel.</p>
+   <p><strong>Grievance Officer:</strong> [Add full name]<br><strong>Email:</strong> [Add grievance email]<br><strong>Address:</strong> [Add registered office address]<br><strong>Phone:</strong> [Add support number]</p>
+   <p>Applicable e-commerce complaints will be acknowledged and resolved within the time limits prescribed by Indian law, including the applicable 48-hour acknowledgement and one-month redressal requirements.</p>
+  </div></details>
+  <div class="notice">Legal note: This website contains draft policy summaries, not a substitute for complete legal documents or legal advice. Indian counsel should review the final terms, privacy notices, consent flows, marketplace disclosures, GST and payment structure before launch.</div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap contact">
+  <div><div class="eyebrow">Let's build together</div><h2 style="font-size:clamp(32px,4vw,48px);line-height:1.1">Be part of the <span class="accent">fitness ecosystem.</span></h2><p style="color:var(--muted)">Are you a gym owner, fitness enthusiast, seller or fitness brand? Muscle Crave is building a connected space for the fitness community.</p><a class="btn" href="mailto:musclecravee@gmail.com?subject=Connect%20with%20Muscle%20Crave">Email Muscle Crave ↗</a></div>
+  <div class="contact-box"><h3>Muscle Crave</h3><p><strong style="color:white">Founder</strong><br>Lingolla Bala Trishanth</p><p><strong style="color:white">Co-founders</strong><br>Ollepu Sampath Kumar<br>B. Karthik</p><p><strong style="color:white">Business enquiries</strong><br><a href="mailto:musclecravee@gmail.com">musclecravee@gmail.com</a></p><p><strong style="color:white">Instagram</strong><br><a href="https://www.instagram.com/musclecraveee/" target="_blank" rel="noopener noreferrer">@musclecraveee ↗</a></p></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand"><img src="data:image/webp;base64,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" alt="MC monogram logo"><span class="brand-name">MUSCLE <b>CRAVE</b></span></div><div>© <span id="year"></span> Muscle Crave. All rights reserved.</div><div class="small-links"><a href="#privacy">Privacy</a><a href="#privacy">Terms</a><a href="#privacy">Safety</a><a href="#contact">Contact</a><a href="https://www.instagram.com/musclecraveee/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="mailto:musclecravee@gmail.com">Email</a></div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body></html>
